@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 5: Getting Started with Bootstrap 5</title>
+  <style>
+    /* Custom styles để mô phỏng chính xác các hình ảnh bài tập */
+    .grid-preview .row > [class^="col"] {
+      background-color: #dcdcdc;
+      border: 1px solid #7f7f7f;
+      padding: 15px;
+      font-size: 14px;
+    }
+    .custom-footer-abc {
+      background-color: #dcd3d1;
+      color: #333;
+    }
+    .fpt-orange-bg {
+      background-color: #f37021 !important;
+    }
+    .fpt-light-orange-bg {
+      background-color: #fbe3cc !important;
+    }
+    .fpt-dark-footer {
+      background-color: #e87722;
+      color: #fff;
+    }
+    .student-card img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+    }
+    .btn-fpt {
+      background-color: #f37021;
+      color: white;
+    }
+    .btn-fpt:hover {
+      background-color: #d65d14;
+      color: white;
+    }
+  </style>
+</head>
+<body class="bg-light">
+
+  <div class="container-fluid bg-dark py-2 sticky-top no-print shadow">
+    <div class="container d-flex justify-content-between align-items-center">
+      <span class="text-warning fw-bold"><i class="bi bi-bootstrap-fill"></i> Bootstrap 5 Exercises</span>
+      <ul class="nav nav-pills" id="exerciseTab" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active btn-sm" id="ex1-tab" data-bs-toggle="tab" data-bs-target="#ex1" type="button" role="tab">Hình 1 (Grid)</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link btn-sm" id="ex2-tab" data-bs-toggle="tab" data-bs-target="#ex2" type="button" role="tab">Hình 2 (Logos)</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link btn-sm" id="ex3-tab" data-bs-toggle="tab" data-bs-target="#ex3" type="button" role="tab">Hình 3 (Grid + Nav)</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link btn-sm" id="ex4-tab" data-bs-toggle="tab" data-bs-target="#ex4" type="button" role="tab">Hình 4 (FPT About)</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link btn-sm" id="ex5-tab" data-bs-toggle="tab" data-bs-target="#ex5" type="button" role="tab">Hình 5 (FPT Attendance)</button>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="tab-content" id="exerciseTabContent">
+    
+    <div class="tab-pane fade show active" id="ex1" role="tabpanel">
+      <div class="container-fluid bg-secondary bg-opacity-10 py-5">
+        <div class="container">
+          <h1 class="display-4 fw-normal text-dark text-start">Let's test the grid!</h1>
+        </div>
+      </div>
+      <div class="container my-5 grid-preview">
+        <div class="row g-0">
+          <div class="col-6">First col</div>
+          <div class="col-6">Second col</div>
+        </div>
+        <div class="row g-0">
+          <div class="col-4">col</div>
+          <div class="col-4">col</div>
+          <div class="col-4">col</div>
+        </div>
+        <div class="row g-0">
+          <div class="col-3">col</div>
+          <div class="col-3">col</div>
+          <div class="col-3">col</div>
+          <div class="col-3">col</div>
+        </div>
+      </div>
+      <div class="container-fluid custom-footer-abc text-center py-4 mt-5">
+        <h1 class="fw-semibold m-0" style="font-size: 3.5rem;">Created by ABC!</h1>
+      </div>
+    </div>
+
+    <div class="tab-pane fade" id="ex2" role="tabpanel">
+      <div class="container-fluid bg-secondary bg-opacity-10 py-5 text-center">
+        <h1 class="display-5 fw-normal text-dark">My First Bootstrap Page</h1>
+      </div>
+      <div class="container my-5 py-4">
+        <div class="row justify-content-center align-items-center text-center g-4">
+          <div class="col-6 col-md-3">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" class="img-fluid w-75">
+          </div>
+          <div class="col-6 col-md-3">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" class="img-fluid w-75">
+          </div>
+          <div class="col-6 col-md-3">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" class="img-fluid w-75">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-pane fade" id="ex3" role="tabpanel">
+      <div class="container-fluid bg-secondary bg-opacity-10 py-5">
+        <div class="container">
+          <h1 class="display-4 fw-normal text-dark text-start">Let's test the grid!</h1>
+        </div>
+      </div>
+      <div class="container my-4">
+        <ul class="nav">
+          <li class="nav-item"><a class="nav-link active px-3" href="#">Active</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="#">Link</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="#">Link</a></li>
+          <li class="nav-item"><a class="nav-link disabled px-3" href="#" tabindex="-1" aria-disabled="true">Disabled</a></li>
+        </ul>
+      </div>
+      <div class="container my-5 grid-preview">
+        <div class="row g-0">
+          <div class="col-6">First col</div>
+          <div class="col-6">Second col</div>
+        </div>
+        <div class="row g-0">
+          <div class="col-4">col</div>
+          <div class="col-4">col</div>
+          <div class="col-4">col</div>
+        </div>
+        <div class="row g-0">
+          <div class="col-3">col</div>
+          <div class="col-3">col</div>
+          <div class="col-3">col</div>
+          <div class="col-3">col</div>
+        </div>
+      </div>
+      <div class="container-fluid custom-footer-abc text-center py-4 mt-5">
+        <h1 class="fw-semibold m-0" style="font-size: 3.5rem;">Created by ABC!</h1>
+      </div>
+    </div>
+
+    <div class="tab-pane fade" id="ex4" role="tabpanel">
+      <div class="container-fluid fpt-orange-bg text-center py-4">
+        <div class="bg-white d-inline-block p-3 rounded mb-3 shadow-sm">
+          <h2 class="text-primary fw-bold m-0 d-flex align-items-center justify-content-center">
+            <span class="text-danger">FPT</span>&nbsp;<span class="text-dark fs-4">Education</span>
+          </h2>
+          <h4 class="text-warning fw-bold tracking-widest m-0 fs-5 text-uppercase">FPT University</h4>
+        </div>
+        <div class="d-flex justify-content-center gap-3 text-white mt-2">
+          <a href="#" class="text-white text-decoration-none px-2 fw-medium">Home</a>
+          <a href="#" class="text-white text-decoration-none px-2 fw-medium">About</a>
+          <a href="#" class="text-white text-decoration-none px-2 fw-medium">Contact</a>
+        </div>
+      </div>
+      <div class="container text-center my-5 py-3">
+        <h2 class="fw-bold text-dark mb-3">About</h2>
+        <p class="text-muted mb-5">This is the about section of the website.</p>
+        <h2 class="fw-bold text-dark mb-3">Contact</h2>
+        <p class="text-muted">For any inquiries, please contact us at <a href="mailto:example@example.com" class="text-decoration-none text-dark fw-medium">example@example.com</a>.</p>
+      </div>
+      <div class="container-fluid fpt-light-orange-bg text-center py-4 mt-5 border-top">
+        <p class="m-0 text-secondary">© 2023 Website. All rights reserved.</p>
+      </div>
+    </div>
+
+    <div class="tab-pane fade" id="ex5" role="tabpanel">
+      <nav class="navbar navbar-expand-lg navbar-dark fpt-orange-bg shadow-sm py-2">
+        <div class="container">
+          <a class="navbar-brand bg-white p-1 rounded px-2 text-dark fw-bold" href="#">
+            <span class="text-danger">FPT</span> <span class="fs-6">Uni</span>
+          </a>
+          <button class="navbar-brand btn d-lg-none text-white border-0" type="button" data-bs-toggle="collapse" data-bs-target="#fptNav">
+            <i class="bi bi-list"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="fptNav">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item"><a class="nav-link text-white active" href="#"><i class="bi bi-house-door-fill me-1"></i>Trang chủ</a></li>
+              <li class="nav-item"><a class="nav-link text-white-50" href="#"><i class="bi bi-book-half me-1"></i>Ngành học</a></li>
+              <li class="nav-item"><a class="nav-link text-white-50" href="#"><i class="bi bi-person-badge-fill me-1"></i>Tuyển sinh</a></li>
+              <li class="nav-item"><a class="nav-link text-white-50" href="#"><i class="bi bi-list-stars me-1"></i>Sinh viên</a></li>
+            </ul>
+            <form class="d-flex align-items-center">
+              <span class="text-white me-2 text-nowrap">Search:</span>
+              <input class="form-control form-control-sm bg-white" type="search">
+            </form>
+          </div>
+        </div>
+      </nav>
+
+      <div class="container my-3">
+        <div class="ratio ratio-21x9 bg-secondary rounded shadow-sm overflow-hidden d-flex align-items-center justify-content-center text-white" style="background: linear-gradient(135deg, #f37021 0%, #333 100%);">
+          <div class="text-center p-3">
+            <h1 class="display-4 fw-bold">FPT Students Community</h1>
+            <p class="lead d-none d-md-block">Khát Vọng Đổi Thay - Kiến Tạo Tương Lai</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="container my-3">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb bg-secondary bg-opacity-10 p-2 rounded px-3">
+            <li class="breadcrumb-item"><a href="#" class="text-decoration-none">Home</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Students</li>
+          </ol>
+        </nav>
+      </div>
+
+      <div class="container text-center my-4">
+        <h2 class="display-6 fw-normal text-dark">Students Detail</h2>
+      </div>
+
+      <div class="container my-4">
+        <div class="row g-4">
+          
+          <div class="col-12 col-md-6">
+            <div class="card h-100 shadow-sm student-card">
+              <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=400&q=80" class="card-img-top" alt="Student">
+              <div class="card-body text-center">
+                <h5 class="card-title fw-semibold text-secondary mb-1">DE160182</h5>
+                <div class="d-flex justify-content-between text-muted px-2 my-2 fs-6">
+                  <span>Nguyễn Hữu Quốc Khánh</span>
+                  <span>DaNang</span>
+                </div>
+                <div class="d-flex justify-content-center gap-4 my-3">
+                  <div class="form-check">
+                    <input class="form-check-input" type="radio" name="attendance1" id="absent1">
+                    <label class="form-check-input-label text-muted" for="absent1">Absent</label>
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input" type="radio" name="attendance1" id="present1" checked>
+                    <label class="form-check-input-label text-muted" for="present1">Present</label>
+                  </div>
+                </div>
+                <button type="submit" class="btn btn-fpt btn-sm px-4 shadow-sm">Submit</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6">
+            <div class="card h-100 shadow-sm student-card">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80" class="card-img-top" alt="Student">
+              <div class="card-body text-center">
+                <h5 class="card-title fw-semibold text-secondary mb-1">DE160377</h5>
+                <div class="d-flex justify-content-between text-muted px-2 my-2 fs-6">
+                  <span>Choy Vĩnh Thiên</span>
+                  <span>QuangNam</span>
+                </div>
+                <div class="d-flex justify-content-center gap-4 my-3">
+                  <div class="form-check">
+                    <input class="form-check-input" type="radio" name="attendance2" id="absent2">
+                    <label class="form-check-input-label text-muted" for="absent2">Absent</label>
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input" type="radio" name="attendance2" id="present2" checked>
+                    <label class="form-check-input-label text-muted" for="present2">Present</label>
+                  </div>
+                </div>
+                <button type="submit" class="btn btn-fpt btn-sm px-4 shadow-sm">Submit</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6">
+            <div class="card h-100 shadow-sm student-card">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80" class="card-img-top" alt="Student">
+              <div class="card-body text-center">
+                <h5 class="card-title fw-semibold text-secondary mb-1">DE160547</h5>
+                <div class="d-flex justify-content-between text-muted px-2 my-2 fs-6">
+                  <span>Đỗ Nguyên Phúc</span>
+                  <span>QuangNam</span>
+                </div>
+                <div class="d-flex justify-content-center gap-4 my-3">
+                  <div class="form-check">
+                    <input class="form-check-input" type="radio" name="attendance3" id="absent3">
+                    <label class="form-check-input-label text-muted" for="absent3">Absent</label>
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input" type="radio" name="attendance3" id="present3" checked>
+                    <label class="form-check-input-label text-muted" for="present3">Present</label>
+                  </div>
+                </div>
+                <button type="submit" class="btn btn-fpt btn-sm px-4 shadow-sm">Submit</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6">
+            <div class="card h-100 shadow-sm student-card">
+              <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=400&q=80" class="card-img-top" alt="Student">
+              <div class="card-body text-center">
+                <h5 class="card-title fw-semibold text-secondary mb-1">DE170049</h5>
+                <div class="d-flex justify-content-between text-muted px-2 my-2 fs-6">
+                  <span>Lê Hoàng Minh</span>
+                  <span>DaNang</span>
+                </div>
+                <div class="d-flex justify-content-center gap-4 my-3">
+                  <div class="form-check">
+                    <input class="form-check-input" type="radio" name="attendance4" id="absent4">
+                    <label class="form-check-input-label text-muted" for="absent4">Absent</label>
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input" type="radio" name="attendance4" id="present4" checked>
+                    <label class="form-check-input-label text-muted" for="present4">Present</label>
+                  </div>
+                </div>
+                <button type="submit" class="btn btn-fpt btn-sm px-4 shadow-sm">Submit</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <footer class="fpt-dark-footer py-4 mt-5">
+        <div class="container">
+          <div class="row align-items-center g-3">
+            <div class="col-12 col-md-6 text-start">
+              <h5 class="fw-bold text-uppercase m-0 mb-1 fs-6">Our Address</h5>
+              <p class="small m-0 text-white-50">Khu đô thị FPT Đà Nẵng</p>
+              <p class="small m-0 text-white-50"><i class="bi bi-telephone-fill me-1"></i>+84023111111</p>
+              <p class="small m-0 text-white-50"><i class="bi bi-printer-fill me-1"></i>+852 8765 4321</p>
+              <p class="small m-0 text-white-50"><i class="bi bi-envelope-fill me-1"></i>fptudn@fpt.edu.vn</p>
+            </div>
+            <div class="col-12 col-md-6 text-md-end text-start fs-4 d-flex gap-3 justify-content-md-end">
+              <a href="#" class="text-white"><i class="bi bi-google"></i></a>
+              <a href="#" class="text-white"><i class="bi bi-facebook"></i></a>
+              <a href="#" class="text-white"><i class="bi bi-linkedin"></i></a>
+              <a href="#" class="text-white"><i class="bi bi-twitter-x"></i></a>
+              <a href="#" class="text-white"><i class="bi bi-youtube"></i></a>
+              <a href="#" class="text-white"><i class="bi bi-envelope"></i></a>
+            </div>
+          </div>
+          <hr class="border-white opacity-25">
+          <div class="text-center text-white-50 small">
+            © Copyright 2023
+          </div>
+        </div>
+      </footer>
+    </div>
+
+  </div>
+
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
